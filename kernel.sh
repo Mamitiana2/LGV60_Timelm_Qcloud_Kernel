@@ -32,7 +32,7 @@ echo "Cleaning old builds..."
 rm -rf $OUT_DIR $ANYKERNEL_DIR *.zip
 
 echo "Cloning AnyKernel3..."
-git clone https://github.com/aqbaloch6205/AnyKernel3 -b kona --single-branch --depth=1 $ANYKERNEL_DIR
+git clone https://github.com/aqbaloch6205/AnyKernel3 -b master --single-branch --depth=1 $ANYKERNEL_DIR
 
 # --- FIX: Dynamically strip out the invalid dot-syntax in the Makefile ---
 echo "Patching arch/arm64/Makefile target options for ZyC-Clang 16..."
